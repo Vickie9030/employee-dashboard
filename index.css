@@ -1,0 +1,32 @@
+@import 'tailwindcss';
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f3f4f6;
+}
+
+/* Print Styles: Hide everything except the table/cards and basic headers */
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  .print-hide {
+    display: none !important;
+  }
+  header {
+    display: none !important;
+  }
+  .flex.space-x-1.mb-8 {
+    display: none !important;
+  }
+  body {
+    background: white;
+  }
+  .shadow-md {
+    box-shadow: none  !important;
+  }
+  .border {
+    border: none !important;
+  }
+}
